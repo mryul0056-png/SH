@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/6e312a6601fae898.css","style"]
+:HL["/_next/static/chunks/5382f8f66875c528.css","style"]
 :HL["https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?auto=format&fit=crop&q=80","image"]
 :HL["https://images.unsplash.com/photo-1520333789090-1afc82db536a?auto=format&fit=crop&q=80&sig=1","image"]
 :HL["https://images.unsplash.com/photo-1520333789090-1afc82db536a?auto=format&fit=crop&q=80&sig=2","image"]
 :HL["https://images.unsplash.com/photo-1520333789090-1afc82db536a?auto=format&fit=crop&q=80&sig=3","image"]
-0:{"buildId":"O9HypXyTB391-gHH9E8P4","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"s6OFFDhkoxVrToyYvaqui","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
